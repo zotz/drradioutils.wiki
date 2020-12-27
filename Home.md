@@ -7,6 +7,10 @@ rivfeed4.py is the replacement python script that just will not work.
 
 mysql logs from each:
 
+`
+
+
+
 #=========================================================
 # From rivfeed4.php
 #201227 13:12:05	 2404 Query	SELECT * FROM rivque WHERE MainBid ORDER BY BidAmt DESC, BidId ASC LIMIT 1
@@ -28,7 +32,7 @@ mysql logs from each:
 #		 2430 Query	INSERT INTO rivtran (TranId, BidId, ParentBid, CUT_NAME, CART_NUMBER, ARTIST, TITLE, BidAmt, OBidAmt, BidTime, LiveQueTime) VALUES ( '', '375', '374', '010001_001', '10001', 'Rupert & The Rolling Coins', 'The Mail', '2.00', '2.00', '2020-12-27 13:15:36', '2020-12-27 13:24:24.898540' )
 #		 2430 Query	INSERT INTO rivtran (TranId, BidId, ParentBid, CUT_NAME, CART_NUMBER, ARTIST, TITLE, BidAmt, OBidAmt, BidTime, LiveQueTime) VALUES ( '', '376', '374', '010001_001', '10001', 'Rupert & The Rolling Coins', 'The Mail', '2.00', '2.00', '2020-12-27 13:15:45', '2020-12-27 13:24:24.900105' )
 
-
+`
 The php scripts affects the database tables as I expect. The python script has no effect on the database tables that I can see.
 
 Anyone have an ideas on where I should look next? I have been at this for a few days now.
