@@ -10,6 +10,7 @@ mysql logs from each:
 `=========================================================
  From rivfeed4.php
 201227 13:12:05
+
 	 2404 Query	SELECT * FROM rivque WHERE MainBid ORDER BY BidAmt DESC, BidId ASC LIMIT 1
 	 2404 Query	DELETE FROM rivque WHERE BidId = '371'
 	 2404 Query	SELECT * FROM rivque WHERE ParentBid = '371'
@@ -21,6 +22,7 @@ mysql logs from each:
 =========================================================
  From rivfeed4.py
 201227 13:24:24
+
 	 2430 Query	SELECT * FROM rivque WHERE MainBid ORDER BY BidAmt DESC, BidId ASC LIMIT 1
 	 2430 Query	DELETE FROM rivque WHERE BidId = '374'
 	 2430 Query	SELECT * FROM rivque WHERE ParentBid = '374'
