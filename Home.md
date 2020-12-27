@@ -7,8 +7,11 @@ rivfeed4.py is the replacement python script that just will not work.
 
 mysql logs from each:
 
-`=========================================================
- From rivfeed4.php
+`
+=========================================================
+
+From rivfeed4.php
+
 201227 13:12:05
 
 	 2404 Query	SELECT * FROM rivque WHERE MainBid ORDER BY BidAmt DESC, BidId ASC LIMIT 1
@@ -19,8 +22,11 @@ mysql logs from each:
 	 2404 Query	INSERT INTO rivtran (TranId, BidId, CUT_NAME, CART_NUMBER, ARTIST, TITLE, BidAmt, BidTime, LiveQueTime) VALUES ( '', '371', '010001_001', '10001', 'Rupert & The Rolling Coins', 'The Mail', '6.00', '2020-12-27 13:03:53', '2020-12-27 13:12:06' )
 	 2404 Query	INSERT INTO rivtran (TranId, BidId, ParentBid, CUT_NAME, CART_NUMBER, ARTIST, TITLE, BidAmt, OBidAmt, BidTime, LiveQueTime) VALUES ( '', '372', '371', '010001_001', '10001', 'Rupert & The Rolling Coins', 'The Mail', '2.00', '2.00', '2020-12-27 13:04:06', '2020-12-27 13:12:06' )
 	 2404 Query	INSERT INTO rivtran (TranId, BidId, ParentBid, CUT_NAME, CART_NUMBER, ARTIST, TITLE, BidAmt, OBidAmt, BidTime, LiveQueTime) VALUES ( '', '373', '371', '010001_001', '10001', 'Rupert & The Rolling Coins', 'The Mail', '3.00', '3.00', '2020-12-27 13:04:18', '2020-12-27 13:12:06' )
+
 =========================================================
- From rivfeed4.py
+
+From rivfeed4.py
+
 201227 13:24:24
 
 	 2430 Query	SELECT * FROM rivque WHERE MainBid ORDER BY BidAmt DESC, BidId ASC LIMIT 1
